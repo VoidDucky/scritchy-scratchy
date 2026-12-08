@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta http-equiv="Cache-Control" content="no-store">
-  <title>Scritchy Scratchy — Clean Build</title>
+  <title>Scratch Table</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap');
     :root{--ink:#302340;--plum:#70467e;--paper:#fff8e9;--coral:#f06f5d;--sun:#ffd64d;--teal:#35b8b0;--mint:#8ed3a6;--lav:#bba8e5;--line:rgba(48,35,64,.2)}
@@ -29,7 +29,7 @@
 </head>
 <body>
 <main class="world"><div class="table-surface" aria-hidden="true"></div><div class="shell">
-  <header><div class="brand"><h1>SCRITCHY<br>SCRATCHY</h1><span>clean sunny table build</span></div><div class="stats"><span class="stat" id="coinCount">coins 12</span><span class="stat" id="cash">$ 250</span><button class="sound" id="soundBtn">sound / on</button></div></header>
+  <header><div class="brand" aria-hidden="true"></div><div class="stats"><span class="stat" id="coinCount">coins 12</span><span class="stat" id="cash">$ 250</span><button class="sound" id="soundBtn">sound / on</button></div></header>
   <section class="layout">
     <aside class="left"><div class="rail-title"><h2>scratch counter</h2><span id="prestige">prestige 0</span></div><div class="tabs"><button class="tab active" data-tab="cards">scratch cards</button><button class="tab" data-tab="devices">devices</button></div><div class="panel active" id="cardsPanel"><article class="shop" style="--accent:#ffd64d"><h3>Two win</h3><p>3 slots · match two symbols to win $10</p><div class="shop-row"><span>$ 10</span><button class="buy" onclick="window.buyCardFallback('two')">buy card</button></div></article><article class="shop locked" style="--accent:#71c9c2"><h3>Disco draw</h3><p>5 slots · match three symbols to win $50</p><span class="locked-note">unlock at $ 300</span><div class="shop-row"><span>$ 50</span><button class="buy" disabled>locked</button></div></article><article class="shop locked" style="--accent:#9fca71"><h3>Apple tree</h3><p>7 slots · matches pay $500 · a worm costs $100</p><span class="locked-note">unlock at $ 500</span><div class="shop-row"><span>$ 500</span><button class="buy" disabled>locked</button></div></article><article class="shop locked" style="--accent:#bba8e5"><h3>Lucky slots</h3><p>6 slots + bonus slot · match three for $2,000</p><span class="locked-note">unlock at $ 2,000</span><div class="shop-row"><span>$ 2,000</span><button class="buy" disabled>locked</button></div></article></div><div class="panel" id="devicesPanel"></div></aside>
     <section class="center"><p class="eyebrow">the sunny counter</p><h2>Pick a card.<br><em>Scratch your luck.</em></h2><p class="hint" id="hint">buy a card on the left · it lands on the mat</p><div class="mat" id="mat"><div class="empty" id="empty">your cards will land here</div><div class="bot-object" id="bot" hidden><h3>scratch bot</h3><p>drag a card here and it will scratch for you.</p><div class="bot-status" id="botStatus">waiting</div></div></div><div class="progress"><span>cards played <b id="played">0</b></span><span id="status">choose your flavor</span></div></section>
